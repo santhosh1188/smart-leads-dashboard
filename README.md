@@ -76,7 +76,7 @@ Make sure you have Docker and Docker Compose installed.
 ```bash
 docker-compose up --build
 ```
-- Frontend will run on `http://localhost:80`
+- Frontend will run on `http://localhost:5173`
 - Backend API will run on `http://localhost:5000`
 - MongoDB will run on `mongodb://localhost:27017`
 
